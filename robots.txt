@@ -1,0 +1,28 @@
+# Ne concerne que la page /maison/ de ce domaine (aerocontact-group.github.io).
+User-agent: *
+Disallow: /maison/
+
+User-agent: GPTBot
+Disallow: /maison/
+User-agent: ChatGPT-User
+Disallow: /maison/
+User-agent: OAI-SearchBot
+Disallow: /maison/
+User-agent: ClaudeBot
+Disallow: /maison/
+User-agent: Claude-Web
+Disallow: /maison/
+User-agent: anthropic-ai
+Disallow: /maison/
+User-agent: Google-Extended
+Disallow: /maison/
+User-agent: CCBot
+Disallow: /maison/
+User-agent: PerplexityBot
+Disallow: /maison/
+User-agent: Bytespider
+Disallow: /maison/
+User-agent: Applebot-Extended
+Disallow: /maison/
+User-agent: meta-externalagent
+Disallow: /maison/
